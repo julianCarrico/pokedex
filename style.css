@@ -1,0 +1,197 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("./pokemon-bg.jpg") no-repeat;
+    background-size: cover;
+}
+
+#content-box {
+    height: 500px;
+    width: 500px;
+    border: 10px solid lightgray;
+    border-radius: 10px;
+    /*background-color: green;*/
+    margin: 0 auto;
+    margin-top: 60px;
+    display: flex;
+    background: url("./pokeball.jpg") no-repeat;
+    background-size: cover;
+}
+
+#pokemon-info {
+    width: 250px;
+    height: 500px;
+    /*background-color: cyan;*/
+    text-align: center;
+}
+
+#pokemon-list {
+    width: 250px;
+    height: 500px;
+    /*background-color: yellow;*/
+    font-size: 18px;
+    overflow-y: auto;
+    cursor: pointer;
+}
+
+.pokemon-name {
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    margin: 5px;
+    padding: 5px;
+}
+
+
+/* LOCATION CONTAINER */
+#pokemon-location {
+    width: 230px;
+    max-height: 120px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 10px auto;
+    padding: 5px;
+    font-size: 16px;
+    overflow-y: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* EACH LOCATION ENTRY */
+.location-entry {
+    background-color: #f4f4f4;
+    border: 1px solid #888;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    color: #333;
+    white-space: nowrap;
+    text-transform: capitalize;
+    /* Makes “route-1-area” → “Route 1 area” */
+    transition: 0.2s ease;
+}
+
+#pokemon-info img {
+    width: 120px;
+    height: 120px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 20px;
+    background-color: white;
+}
+
+#pokemon-type {
+    margin-top: 10px;
+}
+
+.type-box {
+    padding: 3px;
+    margin: 5px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.normal {
+    background-color: beige;
+    color: black;
+}
+
+.fire {
+    background-color: orange;
+    color: white;
+}
+
+.grass {
+    background-color: green;
+    color: white;
+}
+
+.water {
+    background-color: blue;
+    color: white;
+}
+
+.ice {
+    background-color: lightblue;
+    color: black;
+}
+
+.electric {
+    background-color: gold;
+    color: black;
+}
+
+.fighting {
+    background-color: darkred;
+    color: white;
+}
+
+.flying {
+    background-color: skyblue;
+    color: black;
+}
+
+.bug {
+    background-color: yellowgreen;
+    color: white;
+}
+
+.ghost {
+    background-color: purple;
+    color: white;
+}
+
+.rock {
+    background-color: sienna;
+    color: white;
+}
+
+.ground {
+    background-color: burlywood;
+    color: black;
+}
+
+.steel {
+    background-color: silver;
+    color: black;
+}
+
+.dark {
+    background-color: darkgray;
+    color: white;
+}
+
+.psychic {
+    background-color: palevioletred;
+    color: white;
+}
+
+.fairy {
+    background-color: pink;
+    color: black;
+}
+
+.dragon {
+    background-color: teal;
+    color: white;
+}
+
+.poison {
+    background-color: darkviolet;
+    color: white;
+}
+
+#pokemon-description {
+    width: 230px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 10px;
+    padding: 2px;
+    font-size: 18px;
+    overflow-y: auto;
+}
